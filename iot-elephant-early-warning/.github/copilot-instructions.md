@@ -21,13 +21,32 @@ Read project context in this order (do not load every document automatically):
 
 Read `documentation/ai-workflow/TASK_LOG.md` only when historical information is needed.
 
-## Context Update Rules
-At the end of each meaningful task:
-- Update `documentation/ai-workflow/TASK_CONTEXT.md` with the latest verified state.
-- Record important decisions in `documentation/ai-workflow/TECHNICAL_DECISIONS.md` (never overwrite previous decisions without recording the reason).
-- Add a concise entry to `documentation/ai-workflow/TASK_LOG.md`.
-- Update `documentation/ai-workflow/PROJECT_CONTEXT.md` only when stable project facts change.
-- Never mark a task complete without verification.
+## Context Update & Task Completion Protocol
+### Task Lifecycle
+Use these statuses accurately:
+- `NOT STARTED`
+- `IN PROGRESS`
+- `BLOCKED`
+- `NEEDS USER CONFIRMATION`
+- `COMPLETED` (work finished, not yet validated)
+- `VERIFIED` (backed by actual validation evidence; never mark `VERIFIED` without it)
+
+### End-of-Task Checklist
+At the end of every meaningful task:
+1. Review all changes and confirm the requested scope was fulfilled.
+2. Run relevant tests or validation and record actual results (never invent or extrapolate).
+3. Identify any unresolved issues or blockers.
+4. Update `documentation/ai-workflow/TASK_CONTEXT.md` with the latest verified state.
+5. Update `documentation/ai-workflow/TECHNICAL_DECISIONS.md` if a meaningful decision was made (never overwrite previous decisions without recording the reason).
+6. Add a concise entry to `documentation/ai-workflow/TASK_LOG.md`.
+7. Update `documentation/ai-workflow/PROJECT_CONTEXT.md` only when stable project facts change.
+8. Update `documentation/ai-workflow/LATEST_HANDOVER.md` with Current State, Work Completed, Validation, Remaining Work, Next Action, and Continuation Instructions.
+
+### Git Awareness
+If Git is available:
+- Check `git status` to identify modified and untracked files.
+- Do not discard user changes.
+- Do not commit or push without explicit user authorization, and never claim changes are committed unless verified.
 
 ## Project Context
 - **Hardware**: Two ESP32 microcontrollers, HC-SR04 ultrasonic distance sensors, LED and buzzer indicators.
