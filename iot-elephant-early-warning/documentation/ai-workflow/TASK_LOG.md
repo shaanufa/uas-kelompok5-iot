@@ -1,0 +1,15 @@
+# Task Log
+
+> [!NOTE]
+> Record meaningful task completion events concisely. Do not log every minor edit or copy full AI responses.
+
+## 2026-12-20 — Persistent AI Project Context & Task Continuity System
+- **Summary**: Audited existing AI instructions and repository state; established `documentation/ai-workflow/` context files (`PROJECT_CONTEXT.md`, `TASK_CONTEXT.md`, `TECHNICAL_DECISIONS.md`, `TASK_LOG.md`) and updated `.github/copilot-instructions.md` with Context Loading and Context Update rules.
+- **Files Affected**:
+  - `iot-elephant-early-warning/documentation/ai-workflow/PROJECT_CONTEXT.md` (created)
+  - `iot-elephant-early-warning/documentation/ai-workflow/TASK_CONTEXT.md` (created)
+  - `iot-elephant-early-warning/documentation/ai-workflow/TECHNICAL_DECISIONS.md` (created)
+  - `iot-elephant-early-warning/documentation/ai-workflow/TASK_LOG.md` (created)
+  - `iot-elephant-early-warning/.github/copilot-instructions.md` (updated)
+- **Validation Performed**: Verified all created/updated files exist and cross-references resolve.
+- **Remaining Issues**: None for AI workflow; physical hardware and end-to-end runtime testing remain pending.

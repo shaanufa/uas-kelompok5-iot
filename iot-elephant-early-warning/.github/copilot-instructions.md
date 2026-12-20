@@ -2,7 +2,7 @@
 
 ## Mandatory Pre-Task Protocol
 Before starting any task:
-1. Read `iot-elephant-early-warning/.github/copilot-instructions.md` first.
+1. Read this primary instruction file completely before any task. From the repository root, its path is `iot-elephant-early-warning/.github/copilot-instructions.md`; from the `iot-elephant-early-warning/` project directory, its path is `.github/copilot-instructions.md`.
 2. Load only relevant existing documentation, skills, source files, and previous task results.
 3. Check the current implementation and continue from the latest verified state.
 4. Avoid repeated investigation, unnecessary file reads, duplicated work, and unrelated changes.
@@ -10,6 +10,24 @@ Before starting any task:
 6. If essential context is missing, ask before making assumptions.
 
 Work incrementally, preserve existing functionality, and optimize token usage.
+
+## Context Loading Rules
+Read project context in this order (do not load every document automatically):
+1. `.github/copilot-instructions.md` (this file)
+2. `documentation/ai-workflow/TASK_CONTEXT.md`
+3. `documentation/ai-workflow/PROJECT_CONTEXT.md`
+4. `documentation/ai-workflow/TECHNICAL_DECISIONS.md` (only when relevant)
+5. Specific technical documents and source files required by the task.
+
+Read `documentation/ai-workflow/TASK_LOG.md` only when historical information is needed.
+
+## Context Update Rules
+At the end of each meaningful task:
+- Update `documentation/ai-workflow/TASK_CONTEXT.md` with the latest verified state.
+- Record important decisions in `documentation/ai-workflow/TECHNICAL_DECISIONS.md` (never overwrite previous decisions without recording the reason).
+- Add a concise entry to `documentation/ai-workflow/TASK_LOG.md`.
+- Update `documentation/ai-workflow/PROJECT_CONTEXT.md` only when stable project facts change.
+- Never mark a task complete without verification.
 
 ## Project Context
 - **Hardware**: Two ESP32 microcontrollers, HC-SR04 ultrasonic distance sensors, LED and buzzer indicators.
