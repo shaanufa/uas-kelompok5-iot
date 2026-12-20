@@ -1,0 +1,45 @@
+TY  - GEN
+AU  - OASIS
+ED  - Banks, Andrew
+ED  - Gupta, Rahul
+TI  - MQTT Version 3.1.1
+PY  - 2014
+DA  - 2014/10/29
+PB  - OASIS
+UR  - http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html
+N1  - OASIS Standard
+ER  - 
+
+TY  - GEN
+AU  - Espressif Systems
+TI  - ESP32 Series Datasheet
+ET  - Version 4.5
+PY  - 2024
+PB  - Espressif Systems
+UR  - https://www.espressif.com/documentation/esp32_datasheet_en.pdf
+N1  - Datasheet
+ER  - 
+
+TY  - GEN
+AU  - Elec Freaks
+TI  - Ultrasonic Ranging Module HC-SR04
+PB  - Elec Freaks
+UR  - https://www.radiolocman.com/datasheet/pdf.html?di=168043
+N1  - Datasheet (tanpa tahun)
+ER  - 
+
+TY  - GEN
+AU  - OpenJS Foundation
+TI  - Node-RED Documentation
+PB  - OpenJS Foundation
+UR  - https://nodered.org/docs/
+Y2  - 2026/11/09
+ER  - 
+
+TY  - GEN
+AU  - Telegram
+TI  - Telegram Bot API
+PB  - Telegram
+UR  - https://core.telegram.org/bots/api
+Y2  - 2026/12/20
+ER  - 
