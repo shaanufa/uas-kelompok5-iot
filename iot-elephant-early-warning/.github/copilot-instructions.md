@@ -14,11 +14,14 @@
 
 ## Agent Skills (Progressive Disclosure)
 Before starting a task, check `.github/skills/` and load only the relevant `SKILL.md`:
+- **ESP32-WROOM 30-Pin Pinout & Hardware**: `.github/skills/esp32-wroom-30pin/SKILL.md`
 - **ESP32 Wi-Fi & Reliability**: `.github/skills/esp32-wifi-reliability/SKILL.md`
 - **ESP32 Debugging & Testing**: `.github/skills/esp32-debugging/SKILL.md`
+- **Systematic Debugging (Root Cause)**: `.github/skills/systematic-debugging/SKILL.md`
 - **MQTT & IoT Messaging**: `.github/skills/mqtt-development/SKILL.md`
 - **Telegram Bot API**: `.github/skills/telegram-bot-builder/SKILL.md`
 - **Frontend Dashboard & UI/UX**: `.github/skills/frontend-design/SKILL.md`
 - **Railway Deployment**: `.github/skills/use-railway/SKILL.md`
 - **README & Documentation**: `.github/skills/create-readme/SKILL.md`
+- **Technical Documentation (Diátaxis)**: `.github/skills/documentation-writer/SKILL.md`
 - **Git Workflow & Commits**: `.github/skills/git-commit/SKILL.md`
