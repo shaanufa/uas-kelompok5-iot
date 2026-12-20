@@ -1,0 +1,31 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+secrets.h
+**/secrets.h
+
+# Arduino / PlatformIO / ESP32 Build Artifacts
+*.bin
+*.elf
+*.map
+.pio/
+build/
+
+# Node.js / Website / Node-RED
+node_modules/
+dist/
+.npm/
+*.log
+npm-debug.log*
+
+# Data & Logs
+*.csv
+logs/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+!.vscode/extensions.json

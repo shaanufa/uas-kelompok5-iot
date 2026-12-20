@@ -1,0 +1,80 @@
+[
+  {
+    "id": "tab-elephant-ews",
+    "type": "tab",
+    "label": "Elephant EWS Monitoring",
+    "disabled": false,
+    "info": "Flow monitoring MQTT dan pencatatan CSV untuk Sistem Peringatan Dini Gajah Liar (Kelompok 5)."
+  },
+  {
+    "id": "mqtt-broker-hivemq",
+    "type": "mqtt-broker",
+    "name": "HiveMQ Public",
+    "broker": "broker.hivemq.com",
+    "port": "1883",
+    "clientid": "nodered-kelompok5-ews",
+    "autoConnect": true,
+    "usetls": false,
+    "protocolVersion": "4",
+    "keepalive": "60",
+    "cleansession": true
+  },
+  {
+    "id": "node-mqtt-in",
+    "type": "mqtt in",
+    "z": "tab-elephant-ews",
+    "name": "Telemetry Input",
+    "topic": "uas/kelompok5/elephant-ews/telemetry",
+    "qos": "1",
+    "datatype": "json",
+    "broker": "mqtt-broker-hivemq",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "x": 140,
+    "y": 120,
+    "wires": [["node-validate-fn"]]
+  },
+  {
+    "id": "node-validate-fn",
+    "type": "function",
+    "z": "tab-elephant-ews",
+    "name": "Validate & Format CSV",
+    "func": "const p = msg.payload;\nif (!p || typeof p.distance_cm !== 'number' || !p.status) {\n    return null;\n}\nconst timestamp = new Date().toISOString();\nconst csvLine = `${timestamp},${p.device_id || 'unknown'},${p.distance_cm},${p.status},${p.uptime_ms || 0}`;\nreturn [\n    { payload: p },\n    { payload: csvLine }\n];",
+    "outputs": 2,
+    "noerr": 0,
+    "x": 370,
+    "y": 120,
+    "wires": [["node-debug-out"], ["node-csv-file"]]
+  },
+  {
+    "id": "node-debug-out",
+    "type": "debug",
+    "z": "tab-elephant-ews",
+    "name": "Live Telemetry",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": true,
+    "complete": "payload",
+    "targetType": "msg",
+    "x": 620,
+    "y": 80,
+    "wires": []
+  },
+  {
+    "id": "node-csv-file",
+    "type": "file",
+    "z": "tab-elephant-ews",
+    "name": "Append CSV Log",
+    "filename": "data/elephant_ews_log.csv",
+    "filenameType": "str",
+    "appendNewline": true,
+    "createDir": true,
+    "overwriteFile": "false",
+    "encoding": "utf8",
+    "x": 630,
+    "y": 160,
+    "wires": [[]]
+  }
+]

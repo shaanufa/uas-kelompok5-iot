@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monitoring — IoT Elephant Early Warning System</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>IoT Elephant Early Warning System</h1>
+      <p class="subtitle">Monitoring Pendukung — Prototipe Dua ESP32 &amp; HC-SR04 (Simulasi Boneka Gajah)</p>
+    </div>
+    <div id="conn-badge" class="badge disconnected">MQTT: Terputus</div>
+  </header>
+
+  <main>
+    <section class="cards">
+      <div class="card">
+        <span class="label">Status Peringatan</span>
+        <strong id="status-value" class="status-text">--</strong>
+        <span id="sim-banner" class="sim-badge hidden">SIMULATION</span>
+      </div>
+      <div class="card">
+        <span class="label">Jarak Objek Terukur</span>
+        <strong id="distance-value">-- cm</strong>
+      </div>
+      <div class="card">
+        <span class="label">Device ID</span>
+        <strong id="device-value">--</strong>
+      </div>
+      <div class="card">
+        <span class="label">Pembaruan Terakhir</span>
+        <strong id="time-value">--</strong>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button id="btn-sim" type="button">Uji Tampilan (SIMULATION)</button>
+      <span class="note">Catatan: Sensor HC-SR04 hanya mengukur jarak objek, bukan pengenalan spesies gajah.</span>
+    </section>
+
+    <section class="history">
+      <h2>Riwayat Data Terbaru</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Waktu</th>
+            <th>Device ID</th>
+            <th>Jarak (cm)</th>
+            <th>Status</th>
+            <th>Sumber</th>
+          </tr>
+        </thead>
+        <tbody id="history-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
