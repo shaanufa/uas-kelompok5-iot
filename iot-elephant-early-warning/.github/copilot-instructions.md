@@ -1,5 +1,16 @@
 # Copilot Instructions — `iot-elephant-early-warning`
 
+## Mandatory Pre-Task Protocol
+Before starting any task:
+1. Read `iot-elephant-early-warning/.github/copilot-instructions.md` first.
+2. Load only relevant existing documentation, skills, source files, and previous task results.
+3. Check the current implementation and continue from the latest verified state.
+4. Avoid repeated investigation, unnecessary file reads, duplicated work, and unrelated changes.
+5. Reuse existing project patterns, decisions, and completed outputs.
+6. If essential context is missing, ask before making assumptions.
+
+Work incrementally, preserve existing functionality, and optimize token usage.
+
 ## Project Context
 - **Hardware**: Two ESP32 microcontrollers, HC-SR04 ultrasonic distance sensors, LED and buzzer indicators.
 - **Simulation Object**: Toy/plush elephant (*boneka gajah*) used to simulate proximity events.
