@@ -29,3 +29,7 @@ Thumbs.db
 *.swp
 .vscode/
 !.vscode/extensions.json
+
+
+# Laporan
+/laporan/

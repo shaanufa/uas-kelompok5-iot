@@ -24,3 +24,5 @@
   - `iot-elephant-early-warning/.github/copilot-instructions.md` (updated)
 - **Validation Performed**: Verified all created/updated files exist and cross-references resolve.
 - **Remaining Issues**: None for AI workflow; physical hardware and end-to-end runtime testing remain pending.
+
+- **2026-12-20**: Created Final BOM Markdown ([IoT_Elephant_Early_Warning_Final_BOM.md](../../hardware/bom/IoT_Elephant_Early_Warning_Final_BOM.md)) and PDF ([IoT_Elephant_Early_Warning_Final_BOM.pdf](../../hardware/bom/IoT_Elephant_Early_Warning_Final_BOM.pdf)) — 30 physical entries + 8 software/service items, validated 8 pages via `read_file`.
